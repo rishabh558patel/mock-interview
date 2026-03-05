@@ -1,0 +1,14 @@
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+.DS_Store
+.env
+task1/node_modules/
+task3/node_modules/
+task1/.env
+task3/.env
+
